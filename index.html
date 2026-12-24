@@ -1,131 +1,409 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <!-- Basic information about the website -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="K. Eshanth Reddy - Portfolio">
     <title>K. Eshanth Reddy | Portfolio</title>
-
-    <!-- Connecting the CSS file -->
     <link rel="stylesheet" href="design.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- Navigation and Header Section -->
-    <header>
-        <nav>
-            <h2 class="logo">Eshanth.</h2>
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Eshanth<span>.</span></a>
 
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-
-        <!-- Main Introduction Section -->
-        <div class="hero">
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-            <h1>Hi, I'm <span>K. Eshanth Reddy</span></h1>
-
-            <h3>Student | Tech Learner | Future Innovator</h3>
-
-            <p class="intro">
-                Passionate about technology, creativity
-                and learning something new every day.
-            </p>
-
-            <a href="#about" class="btn">Explore My Portfolio</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#opensource">Open Source</a>
+            <a href="#contact" class="contact-btn">Contact ↗</a>
         </div>
-    </header>
+    </nav>
+</header>
 
-    <!-- About Me Section -->
-    <section id="about">
-        <h2>About <span>Me</span></h2>
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">COMPUTER SCIENCE · AI · ROBOTICS</p>
 
-        <div class="about-card">
-            <p>
-                I am a student and tech learner who is
-                interested in learning new things.
-                I enjoy exploring technology, discovering
-                new ideas and improving my knowledge.
-                I believe in learning something new every day.
-            </p>
+        <h1>Hi, I'm <span>K. Eshanth Reddy.</span></h1>
+
+        <h2>B.Tech Computer Science Student | Software, AI & Robotics</h2>
+
+        <p class="description">
+            I enjoy exploring how AI and large language models work,
+            and building interactive tools that make technical concepts
+            easier to understand. I also enjoy hands-on work involving
+            software development, CAD modelling and embedded systems.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">Explore My Work ↘</a>
         </div>
-    </section>
 
-    <!-- Skills and Interests Section -->
-    <section id="skills">
-        <h2>My <span>Interests</span></h2>
-
-        <div class="card-container">
-
-            <div class="card">
-                <h3>🏆 Sports</h3>
-                <p>
-                    I enjoy playing sports and developing
-                    teamwork and discipline.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>💡 Exploring</h3>
-                <p>
-                    I love exploring new things,
-                    technologies and creative ideas.
-                </p>
-            </div>
-
+        <div class="social-links">
+            <a href="https://github.com/reddieshanth-cpu" target="_blank">GitHub ↗</a>
+            <a href="mailto:reddieshanth@gmail.com">Email ↗</a>
         </div>
-    </section>
+    </div>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>My <span>Projects</span></h2>
-
-        <div class="project-card">
-            <h3>⚽ RoboSoccer</h3>
-
-            <p>
-                I have worked on a RoboSoccer project
-                that combines robotics, creativity
-                and technology.
-            </p>
-
-            <p class="project-tag">Robotics | Technology</p>
+    <div class="hero-card">
+        <div class="avatar">E</div>
+        <h3>K. Eshanth Reddy</h3>
+        <p>Building, experimenting and learning every day.</p>
+        <div class="tags">
+            <span>AI / ML</span>
+            <span>Software</span>
+            <span>Robotics</span>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact <span>Me</span></h2>
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+    <p class="section-label">01 / ABOUT</p>
+    <h2>A little about <span>me.</span></h2>
+
+    <div class="about-card">
+        <p class="about-intro">
+            I'm a first-year B.Tech Computer Science student at
+            <strong>Newton School of Technology (S-VYASA University), Bengaluru.</strong>
+        </p>
 
         <p>
-            Have an idea or want to connect?
-            Feel free to reach out!
+            I enjoy understanding how technology works beneath the surface.
+            From experimenting with LLM APIs and embeddings to building
+            useful web experiences and exploring robotics, I like learning
+            by building, testing ideas and collaborating with others.
         </p>
 
-        <a href="mailto:reddieshanth@gmail.com" class="btn">
-            Email Me
-        </a>
+        <div class="education">
+            <div>
+                <small>EDUCATION</small>
+                <h3>B.Tech in Computer Science</h3>
+                <p>2026 – Present</p>
+            </div>
 
-        <p class="email">
-            reddieshanth@gmail.com
+            <div>
+                <small>LOCATION</small>
+                <h3>Bengaluru, India</h3>
+                <p>Newton School of Technology</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="coursework">
+        <small>CURRENT COURSEWORK</small>
+        <p>
+            Problem Solving with Programming · Mathematics ·
+            Applied Physics · Statistics & AI
         </p>
-    </section>
+    </div>
+</section>
 
-    <!-- Footer Section -->
-    <footer>
-        <p>© 2026 K. Eshanth Reddy | All Rights Reserved</p>
-        <p>Designed with passion 💜</p>
-    </footer>
+<!-- SKILLS SECTION -->
+<section class="section alternate" id="skills">
+    <p class="section-label">02 / TOOLKIT</p>
+    <h2>Skills & <span>Technologies.</span></h2>
+    <p class="section-description">
+        Tools and concepts I work with and continue to develop.
+    </p>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Languages</h3>
+            <div class="tags">
+                <span>Python</span>
+                <span>TypeScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools & Platforms</h3>
+            <div class="tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>PyCharm</span>
+                <span>Vercel</span>
+                <span>Fusion 360</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>AI & Machine Learning</h3>
+            <div class="tags">
+                <span>LLM APIs</span>
+                <span>Prompting</span>
+                <span>Tokenization</span>
+                <span>Embeddings</span>
+                <span>scikit-learn</span>
+                <span>statsmodels</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>CS Fundamentals</h3>
+            <div class="tags">
+                <span>Operating Systems</span>
+                <span>Git Internals</span>
+                <span>Networking Basics</span>
+                <span>Problem Solving</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section class="section" id="projects">
+    <p class="section-label">03 / SELECTED WORK</p>
+    <h2>Things I've <span>built.</span></h2>
+    <p class="section-description">
+        Projects where I explore ideas by building them.
+    </p>
+
+    <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card">
+            <div class="project-visual purple">
+                <span>01 / WEB APPLICATION</span>
+                <div class="visual-symbol">AI.</div>
+            </div>
+
+            <div class="project-info">
+                <h3>LLM Playground</h3>
+
+                <p>
+                    Built a browser-based LLM playground with streaming
+                    chat-completion requests and an SSE parser that
+                    handles partial data. Supports stopping requests
+                    using AbortController.
+                </p>
+
+                <ul>
+                    <li>Displays request JSON and model output.</li>
+                    <li>Shows web-search source cards, response timing,
+                        token speed and rate-limit headroom.</li>
+                    <li>Exports requests as cURL or Python.</li>
+                    <li>Includes prompt-technique detection and
+                        an XSS-safe Markdown renderer.</li>
+                </ul>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Groq API</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://llm-playground-henna-beta.vercel.app/" target="_blank">Live Demo ↗</a>
+                    <a href="https://github.com/reddieshanth-cpu" target="_blank">GitHub ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+            <div class="project-visual green">
+                <span>02 / PYTHON</span>
+                <div class="visual-symbol">DD.</div>
+            </div>
+
+            <div class="project-info">
+                <h3>Digital Detective</h3>
+
+                <p>
+                    Created an independent learning project that explores
+                    computer fundamentals through practical missions.
+                </p>
+
+                <ul>
+                    <li>Terminal usage and CLI commands.</li>
+                    <li>Operating systems and number systems.</li>
+                    <li>Git and networking fundamentals.</li>
+                </ul>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Computer Fundamentals</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://github.com/reddieshanth-cpu" target="_blank">GitHub ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+            <div class="project-visual blue">
+                <span>03 / INTERACTIVE LAB</span>
+                <div class="visual-symbol">101.</div>
+            </div>
+
+            <div class="project-info">
+                <h3>LLM Pipeline Explorer</h3>
+
+                <p>
+                    Developed an interactive learning lab that demonstrates
+                    how text becomes tokens and embeddings.
+                </p>
+
+                <ul>
+                    <li>Tokenizer experimentation.</li>
+                    <li>3D sentence visualisation.</li>
+                    <li>Cosine-similarity comparison.</li>
+                </ul>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Embeddings</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://llm-pipeline-explorer-gamma-seven.vercel.app/" target="_blank">Live Demo ↗</a>
+                    <a href="https://github.com/reddieshanth-cpu" target="_blank">GitHub ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- PROJECT 4 -->
+        <article class="project-card">
+            <div class="project-visual orange">
+                <span>04 / ROBOTICS</span>
+                <div class="visual-symbol">BOT.</div>
+            </div>
+
+            <div class="project-info">
+                <h3>ESP32-CAM Surveillance Rover</h3>
+
+                <p>
+                    Currently developing a surveillance robot car
+                    using an ESP32-CAM as part of robotics work.
+                    Also involved in CAD modelling for project design.
+                </p>
+
+                <div class="tags">
+                    <span>ESP32-CAM</span>
+                    <span>Robotics</span>
+                    <span>CAD</span>
+                    <span>Fusion 360</span>
+                </div>
+
+                <p class="project-status">Currently in development</p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- OPEN SOURCE -->
+<section class="section alternate" id="opensource">
+    <p class="section-label">04 / COMMUNITY</p>
+    <h2>Open-source <span>contributions.</span></h2>
+
+    <div class="opensource-card">
+        <div class="opensource-heading">
+            <h3>NST Organisation / EbookFoundation</h3>
+            <span class="pr-count">05 PRs</span>
+        </div>
+
+        <p>
+            Submitted five pull requests covering repository
+            documentation and maintenance.
+        </p>
+
+        <ul>
+            <li>Improved repository documentation.</li>
+            <li>Verified a C++ book listing.</li>
+            <li>Documented Python 2 support status.</li>
+            <li>Added a local .env ignore rule.</li>
+            <li>Removed an outdated Django Girls tutorial status.</li>
+        </ul>
+
+        <p class="note">
+            Verified the local ignore rule using
+            <code>git check-ignore -v</code>.
+            Pull requests were submitted for review.
+        </p>
+    </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section class="section" id="activities">
+    <p class="section-label">05 / BEYOND THE SCREEN</p>
+    <h2>Activities & <span>Interests.</span></h2>
+
+    <div class="activities-grid">
+        <div class="activity-card">
+            <h3>Robotics Club</h3>
+            <p>
+                Participated in the RoboSoccer event and currently
+                working on an ESP32-CAM surveillance rover.
+            </p>
+        </div>
+
+        <div class="activity-card">
+            <h3>Hackathons</h3>
+            <p>
+                Interested in collaborative problem-solving
+                and rapid prototyping.
+            </p>
+        </div>
+
+        <div class="activity-card">
+            <h3>Gemini Game On</h3>
+            <p>
+                Participated in the Gemini Game On event associated
+                with the Google Student Ambassador programme.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+    <p class="section-label">06 / GET IN TOUCH</p>
+
+    <h2>Have an idea?<br><span>Let's connect.</span></h2>
+
+    <p>
+        I'm always interested in learning, building
+        and connecting with people who enjoy technology.
+    </p>
+
+    <a href="mailto:reddieshanth@gmail.com" class="primary-btn">
+        Say Hello ↗
+    </a>
+
+    <div class="contact-details">
+        <a href="mailto:reddieshanth@gmail.com">reddieshanth@gmail.com</a>
+        <span>+91 6305416458</span>
+        <span>Bengaluru, India</span>
+    </div>
+</section>
+
+<footer>
+    <a href="#home" class="logo">Eshanth<span>.</span></a>
+    <p>© <span id="year"></span> K. Eshanth Reddy. Built with curiosity.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
 
 </body>
 </html>
-
